@@ -7,3 +7,4 @@ kaggle.json
 __pycache__/
 *.pcap
 *.pcapng
+.omc/
