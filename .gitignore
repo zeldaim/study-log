@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+.env
+*.env
+kaggle.json
+.ipynb_checkpoints/
+__pycache__/
+*.pcap
+*.pcapng
